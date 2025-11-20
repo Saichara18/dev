@@ -1,0 +1,15 @@
+FROM python latest
+WORKDIR/app
+COPY....
+CMD["python","app.py"]
+
+
+FROM open jdk:21
+WORKDIR/app
+COPY....
+CMD["java","Main"]
+
+
+FROM ngix:alpine
+COPY registration.html/usr/share/nginx/html/registration.html
+EXPOSE 80
